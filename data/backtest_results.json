@@ -1,0 +1,193 @@
+{
+  "timestamp": "2026-07-11T10:23:43.598794",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT"
+  ],
+  "interval": "15m",
+  "all_results": {
+    "BTCUSDT": {
+      "results": {
+        "ema_crossover": {
+          "passed": false,
+          "reason": "zero trades generated",
+          "trades": 0
+        },
+        "rsi_mean_reversion": {
+          "passed": true,
+          "reason": "OK",
+          "trades": 6,
+          "win_rate": 50.0,
+          "profit_factor": 1.252,
+          "net_pnl_usdt": 2.1497,
+          "net_pnl_pct": 0.021,
+          "total_fees": 5.9971,
+          "max_drawdown_pct": 0.08,
+          "sharpe_ratio": 2.298,
+          "final_equity": 10002.15
+        },
+        "bollinger_bounce": {
+          "passed": false,
+          "reason": "net P&L $-4.89 \u2264 0 | profit factor 0.83 < 1.2",
+          "trades": 16,
+          "win_rate": 43.8,
+          "profit_factor": 0.831,
+          "net_pnl_usdt": -4.891,
+          "net_pnl_pct": -0.049,
+          "total_fees": 15.9934,
+          "max_drawdown_pct": 0.12,
+          "sharpe_ratio": -1.883,
+          "final_equity": 9995.11
+        },
+        "vwap_reversion": {
+          "passed": false,
+          "reason": "net P&L $-59.53 \u2264 0 | win rate 28.6% < 40% | profit factor 0.32 < 1.2",
+          "trades": 7,
+          "win_rate": 28.6,
+          "profit_factor": 0.325,
+          "net_pnl_usdt": -59.5292,
+          "net_pnl_pct": -0.595,
+          "total_fees": 7.0091,
+          "max_drawdown_pct": 0.63,
+          "sharpe_ratio": -14.646,
+          "final_equity": 9940.47
+        },
+        "macd_crossover": {
+          "passed": false,
+          "reason": "net P&L $-39.00 \u2264 0 | profit factor 0.66 < 1.2",
+          "trades": 38,
+          "win_rate": 44.7,
+          "profit_factor": 0.665,
+          "net_pnl_usdt": -38.9956,
+          "net_pnl_pct": -0.39,
+          "total_fees": 37.9643,
+          "max_drawdown_pct": 0.65,
+          "sharpe_ratio": -3.424,
+          "final_equity": 9961.0
+        },
+        "stochastic_crossover": {
+          "passed": false,
+          "reason": "net P&L $-12.73 \u2264 0 | profit factor 0.85 < 1.2",
+          "trades": 39,
+          "win_rate": 46.2,
+          "profit_factor": 0.847,
+          "net_pnl_usdt": -12.7319,
+          "net_pnl_pct": -0.127,
+          "total_fees": 39.0016,
+          "max_drawdown_pct": 0.32,
+          "sharpe_ratio": -1.805,
+          "final_equity": 9987.27
+        },
+        "macd_stoch_confluence": {
+          "passed": false,
+          "reason": "net P&L $-72.67 \u2264 0 | win rate 19.0% < 40% | profit factor 0.17 < 1.2",
+          "trades": 42,
+          "win_rate": 19.0,
+          "profit_factor": 0.175,
+          "net_pnl_usdt": -72.6658,
+          "net_pnl_pct": -0.727,
+          "total_fees": 41.8074,
+          "max_drawdown_pct": 0.73,
+          "sharpe_ratio": -14.892,
+          "final_equity": 9927.33
+        }
+      },
+      "passing": [
+        "rsi_mean_reversion"
+      ]
+    },
+    "ETHUSDT": {
+      "results": {
+        "ema_crossover": {
+          "passed": false,
+          "reason": "zero trades generated",
+          "trades": 0
+        },
+        "rsi_mean_reversion": {
+          "passed": false,
+          "reason": "net P&L $-11.88 \u2264 0 | profit factor 0.65 < 1.2",
+          "trades": 9,
+          "win_rate": 55.6,
+          "profit_factor": 0.653,
+          "net_pnl_usdt": -11.8757,
+          "net_pnl_pct": -0.119,
+          "total_fees": 8.9967,
+          "max_drawdown_pct": 0.29,
+          "sharpe_ratio": -4.264,
+          "final_equity": 9988.12
+        },
+        "bollinger_bounce": {
+          "passed": true,
+          "reason": "OK",
+          "trades": 18,
+          "win_rate": 61.1,
+          "profit_factor": 1.219,
+          "net_pnl_usdt": 10.6464,
+          "net_pnl_pct": 0.106,
+          "total_fees": 18.0109,
+          "max_drawdown_pct": 0.21,
+          "sharpe_ratio": 2.178,
+          "final_equity": 10010.65
+        },
+        "vwap_reversion": {
+          "passed": false,
+          "reason": "net P&L $-82.83 \u2264 0 | win rate 20.0% < 40% | profit factor 0.01 < 1.2",
+          "trades": 5,
+          "win_rate": 20.0,
+          "profit_factor": 0.011,
+          "net_pnl_usdt": -82.8309,
+          "net_pnl_pct": -0.828,
+          "total_fees": 5.0178,
+          "max_drawdown_pct": 0.84,
+          "sharpe_ratio": -52.015,
+          "final_equity": 9917.17
+        },
+        "macd_crossover": {
+          "passed": false,
+          "reason": "net P&L $-56.13 \u2264 0 | profit factor 0.67 < 1.2",
+          "trades": 46,
+          "win_rate": 45.7,
+          "profit_factor": 0.674,
+          "net_pnl_usdt": -56.1346,
+          "net_pnl_pct": -0.561,
+          "total_fees": 45.9584,
+          "max_drawdown_pct": 1.13,
+          "sharpe_ratio": -3.583,
+          "final_equity": 9943.87
+        },
+        "stochastic_crossover": {
+          "passed": false,
+          "reason": "net P&L $-43.56 \u2264 0 | profit factor 0.63 < 1.2",
+          "trades": 39,
+          "win_rate": 51.3,
+          "profit_factor": 0.628,
+          "net_pnl_usdt": -43.5615,
+          "net_pnl_pct": -0.436,
+          "total_fees": 38.912,
+          "max_drawdown_pct": 0.6,
+          "sharpe_ratio": -4.722,
+          "final_equity": 9956.44
+        },
+        "macd_stoch_confluence": {
+          "passed": false,
+          "reason": "net P&L $-31.92 \u2264 0 | win rate 33.3% < 40% | profit factor 0.56 < 1.2",
+          "trades": 39,
+          "win_rate": 33.3,
+          "profit_factor": 0.561,
+          "net_pnl_usdt": -31.918,
+          "net_pnl_pct": -0.319,
+          "total_fees": 38.918,
+          "max_drawdown_pct": 0.46,
+          "sharpe_ratio": -6.313,
+          "final_equity": 9968.08
+        }
+      },
+      "passing": [
+        "bollinger_bounce"
+      ]
+    }
+  },
+  "best_symbol": "BTCUSDT",
+  "best_strategy": "rsi_mean_reversion",
+  "best_pf": 1.252
+}

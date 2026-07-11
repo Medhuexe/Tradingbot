@@ -1,0 +1,11 @@
+# Trading Bot Dependencies
+# All versions verified on PyPI 2026-06-21
+# Install with: pip install -r requirements.txt
+
+python-binance==1.0.37     # Binance API connector (testnet=True supported since v1.0.20)
+pandas==2.2.3              # Candle data, backtesting dataframes
+numpy==1.26.4              # Strategy math
+flask==3.1.0               # Live dashboard web server
+requests==2.32.3           # HTTP calls to Binance REST API
+websocket-client==1.8.0    # WebSocket price streaming
+python-dotenv==1.0.1       # Reads .env file for API keys
